@@ -1,0 +1,7 @@
+.venv/
+.venv-ml/
+__pycache__/
+.ipynb_checkpoints/
+.env
+.streamlit/secrets.toml
+*.zip
